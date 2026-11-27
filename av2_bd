@@ -331,3 +331,16 @@ WHERE
 ORDER BY 
     p.preco ASC;
 
+--2
+ SELECT 
+    p.nome, 
+    p.preco, 
+    p.nota_avaliacao
+FROM 
+    produto p
+ORDER BY 
+    p.nota_avaliacao DESC
+LIMIT 4;
+
+
+
