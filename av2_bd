@@ -343,4 +343,16 @@ ORDER BY
 LIMIT 4;
 
 
+--1 REC banco 2 
+SELECT 
+        u.nome,
+        u.email, 
+        u.perfil
+FROM 
+        usuario u
+WHERE
+         u.perfil = 'DESENVOLVEDOR'
+ORDER BY                         
+        u.nome;
+
 
