@@ -319,7 +319,7 @@ SELECT * FROM compra_produto;
 -- 10. Testar tabela pagamento
 SELECT * FROM pagamento;
 
---1
+-- 1
  SELECT 
     p.nome, 
     p.marca, 
@@ -331,7 +331,7 @@ WHERE
 ORDER BY 
     p.preco ASC;
 
---2
+-- 2
  SELECT 
     p.nome, 
     p.preco, 
@@ -343,7 +343,7 @@ ORDER BY
 LIMIT 4;
 
 
---1 REC banco 2 
+-- 1 REC banco 2 
 SELECT 
         u.nome,
         u.email, 
